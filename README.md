@@ -1,1 +1,3 @@
-# d-cor-app
+# decor-app
+This gardening and décor services app is a fully designed and responsive Flutter UI built using GetX for state management, navigation, and localization. The application supports both Arabic and English and includes a complete set of professionally crafted screens such as the onboarding view, login page, home sections, product listings, cart, product details, search functionality, and order confirmation.
+The app focuses on delivering a smooth user experience with clean layouts, intuitive navigation, and adaptive design across all screen sizes. Although not fully backend-integrated yet, the structure is fully prepared for future API integration, making it an excellent foundation for a production-level application
